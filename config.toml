@@ -1,0 +1,41 @@
+# Every parameter of the project is here. Nothing is hard-coded in the SQL or Python files.
+
+[data]                       # synthetic data generator
+seed = 2026
+report_date = 2026-11-30     # the control is run on the evening of this day
+business_days = 20           # days of trading before and including the report date
+trades_per_day = 100
+instruments = 40
+reference_coverage = 0.70    # share of trades for which the counterparty quotes our reference
+split_rate = 0.08            # trades reported by the counterparty as 2 to 4 fills
+repeat_rate = 0.03           # genuine trades that repeat the previous one (same quantity and price)
+rounding_rate = 0.25         # trades whose price is rounded to 2 decimals on the statement
+
+[data.error_rates]           # probability per trade; a trade can carry several errors
+missing_in_statement = 0.015
+missing_in_book = 0.015
+duplicate_in_statement = 0.010
+duplicate_in_book = 0.007
+price = 0.020
+quantity = 0.015
+currency = 0.007
+settlement_date = 0.015
+identifier_format = 0.030
+identifier_wrong = 0.015
+
+[matching]
+# A price difference is accepted when it is below the larger of these two limits.
+price_tolerance_abs = 0.005  # in currency units: half a cent, the most that rounding can explain
+price_tolerance_bps = 0.0    # in basis points of the book price
+max_fills = 5                # largest number of statement lines tried for one split trade
+
+[severity]                   # amounts in EUR, ages in business days since the trade date
+high_amount = 500000
+medium_amount = 50000
+old_after_days = 5
+
+[fx_to_eur]                  # fixed illustrative rates, not market data
+EUR = 1.00
+USD = 0.90
+GBP = 1.15
+CHF = 1.05

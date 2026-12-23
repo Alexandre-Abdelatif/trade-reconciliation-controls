@@ -1,0 +1,288 @@
+break_type,item_ref,note
+currency,TRD-100184,GBP reported as CHF
+currency,TRD-100239,CHF reported as EUR
+currency,TRD-100268,GBP reported as USD
+currency,TRD-100562,CHF reported as GBP
+currency,TRD-100711,CHF reported as GBP
+currency,TRD-100942,CHF reported as USD
+currency,TRD-100954,EUR reported as CHF
+currency,TRD-101093,CHF reported as USD
+currency,TRD-101369,GBP reported as EUR
+currency,TRD-101401,GBP reported as EUR
+currency,TRD-101924,GBP reported as USD
+currency,TRD-101964,CHF reported as USD
+duplicate_in_book,TRD-100101,trade booked twice
+duplicate_in_book,TRD-100102,trade booked twice
+duplicate_in_book,TRD-100503,trade booked twice
+duplicate_in_book,TRD-100604,trade booked twice
+duplicate_in_book,TRD-100805,trade booked twice
+duplicate_in_book,TRD-100906,trade booked twice
+duplicate_in_book,TRD-101107,trade booked twice
+duplicate_in_book,TRD-101108,trade booked twice
+duplicate_in_book,TRD-101209,trade booked twice
+duplicate_in_book,TRD-101210,trade booked twice
+duplicate_in_book,TRD-101511,trade booked twice
+duplicate_in_book,TRD-101512,trade booked twice
+duplicate_in_book,TRD-102013,trade booked twice
+duplicate_in_statement,STM-000113,line sent twice
+duplicate_in_statement,STM-000114,line sent twice
+duplicate_in_statement,STM-000237,line sent twice
+duplicate_in_statement,STM-000238,line sent twice
+duplicate_in_statement,STM-000357,line sent twice
+duplicate_in_statement,STM-000358,line sent twice
+duplicate_in_statement,STM-000359,line sent twice
+duplicate_in_statement,STM-000694,line sent twice
+duplicate_in_statement,STM-000807,line sent twice
+duplicate_in_statement,STM-000808,line sent twice
+duplicate_in_statement,STM-001049,line sent twice
+duplicate_in_statement,STM-001153,line sent twice
+duplicate_in_statement,STM-001267,line sent twice
+duplicate_in_statement,STM-001489,line sent twice
+duplicate_in_statement,STM-001490,line sent twice
+duplicate_in_statement,STM-001604,line sent twice
+duplicate_in_statement,STM-001958,line sent twice
+duplicate_in_statement,STM-002075,line sent twice
+duplicate_in_statement,STM-002076,line sent twice
+duplicate_in_statement,STM-002189,line sent twice
+duplicate_in_statement,STM-002190,line sent twice
+identifier_format,STM-000061,ISIN in another format
+identifier_format,STM-000158,our reference in another format
+identifier_format,STM-000159,our reference in another format
+identifier_format,STM-000218,ISIN in another format
+identifier_format,STM-000346,ISIN in another format
+identifier_format,STM-000355,our reference in another format
+identifier_format,STM-000371,our reference in another format
+identifier_format,STM-000398,our reference in another format
+identifier_format,STM-000426,our reference in another format
+identifier_format,STM-000442,our reference in another format
+identifier_format,STM-000446,ISIN in another format
+identifier_format,STM-000472,our reference in another format
+identifier_format,STM-000475,ISIN in another format
+identifier_format,STM-000504,ISIN in another format
+identifier_format,STM-000526,our reference in another format
+identifier_format,STM-000529,ISIN in another format
+identifier_format,STM-000531,ISIN in another format
+identifier_format,STM-000538,ISIN in another format
+identifier_format,STM-000541,ISIN in another format
+identifier_format,STM-000556,ISIN in another format
+identifier_format,STM-000569,our reference in another format
+identifier_format,STM-000571,our reference in another format
+identifier_format,STM-000597,ISIN in another format
+identifier_format,STM-000667,ISIN in another format
+identifier_format,STM-000708,our reference in another format
+identifier_format,STM-000752,ISIN in another format
+identifier_format,STM-000774,ISIN in another format
+identifier_format,STM-000784,our reference in another format
+identifier_format,STM-000810,ISIN in another format
+identifier_format,STM-000840,ISIN in another format
+identifier_format,STM-000872,ISIN in another format
+identifier_format,STM-000896,our reference in another format
+identifier_format,STM-000909,our reference in another format
+identifier_format,STM-000921,ISIN in another format
+identifier_format,STM-000924,ISIN in another format
+identifier_format,STM-001085,ISIN in another format
+identifier_format,STM-001118,ISIN in another format
+identifier_format,STM-001139,ISIN in another format
+identifier_format,STM-001145,ISIN in another format
+identifier_format,STM-001157,ISIN in another format
+identifier_format,STM-001185,ISIN in another format
+identifier_format,STM-001245,our reference in another format
+identifier_format,STM-001311,our reference in another format
+identifier_format,STM-001318,our reference in another format
+identifier_format,STM-001372,our reference in another format
+identifier_format,STM-001383,ISIN in another format
+identifier_format,STM-001411,our reference in another format
+identifier_format,STM-001442,ISIN in another format
+identifier_format,STM-001532,our reference in another format
+identifier_format,STM-001578,our reference in another format
+identifier_format,STM-001623,ISIN in another format
+identifier_format,STM-001723,our reference in another format
+identifier_format,STM-001730,ISIN in another format
+identifier_format,STM-001791,ISIN in another format
+identifier_format,STM-001853,ISIN in another format
+identifier_format,STM-001876,ISIN in another format
+identifier_format,STM-001905,our reference in another format
+identifier_format,STM-001935,our reference in another format
+identifier_format,STM-001949,ISIN in another format
+identifier_format,STM-002035,our reference in another format
+identifier_format,STM-002058,ISIN in another format
+identifier_format,STM-002138,our reference in another format
+identifier_format,STM-002226,ISIN in another format
+identifier_wrong,STM-000183,wrong digit in the ISIN
+identifier_wrong,STM-000250,wrong digit in the ISIN
+identifier_wrong,STM-000306,wrong digit in the ISIN
+identifier_wrong,STM-000378,wrong digit in our reference
+identifier_wrong,STM-000445,wrong digit in the ISIN
+identifier_wrong,STM-000530,wrong digit in our reference
+identifier_wrong,STM-000776,wrong digit in the ISIN
+identifier_wrong,STM-000807,wrong digit in the ISIN
+identifier_wrong,STM-000915,wrong digit in our reference
+identifier_wrong,STM-000994,wrong digit in the ISIN
+identifier_wrong,STM-001041,wrong digit in the ISIN
+identifier_wrong,STM-001207,wrong digit in the ISIN
+identifier_wrong,STM-001212,wrong digit in the ISIN
+identifier_wrong,STM-001233,wrong digit in our reference
+identifier_wrong,STM-001254,wrong digit in our reference
+identifier_wrong,STM-001328,wrong digit in the ISIN
+identifier_wrong,STM-001465,wrong digit in the ISIN
+identifier_wrong,STM-001753,wrong digit in our reference
+identifier_wrong,STM-001758,wrong digit in our reference
+identifier_wrong,STM-001777,wrong digit in the ISIN
+identifier_wrong,STM-001829,wrong digit in our reference
+identifier_wrong,STM-001831,wrong digit in the ISIN
+identifier_wrong,STM-001953,wrong digit in the ISIN
+identifier_wrong,STM-002017,wrong digit in our reference
+identifier_wrong,STM-002053,wrong digit in our reference
+identifier_wrong,STM-002060,wrong digit in our reference
+identifier_wrong,STM-002069,wrong digit in the ISIN
+identifier_wrong,STM-002147,wrong digit in the ISIN
+identifier_wrong,STM-002204,wrong digit in the ISIN
+missing_in_book,STM-000145,trade never booked
+missing_in_book,STM-000186,trade never booked
+missing_in_book,STM-000366,trade never booked
+missing_in_book,STM-000572,trade never booked
+missing_in_book,STM-000759,trade never booked
+missing_in_book,STM-000767,trade never booked
+missing_in_book,STM-000793,trade never booked
+missing_in_book,STM-000794,trade never booked
+missing_in_book,STM-000798,trade never booked
+missing_in_book,STM-000830,trade never booked
+missing_in_book,STM-001143,trade never booked
+missing_in_book,STM-001179,trade never booked
+missing_in_book,STM-001198,trade never booked
+missing_in_book,STM-001216,trade never booked
+missing_in_book,STM-001326,trade never booked
+missing_in_book,STM-001687,trade never booked
+missing_in_book,STM-001725,trade never booked
+missing_in_book,STM-001773,trade never booked
+missing_in_book,STM-001799,trade never booked
+missing_in_book,STM-001814,trade never booked
+missing_in_book,STM-002037,trade never booked
+missing_in_book,STM-002086,trade never booked
+missing_in_book,STM-002175,trade never booked
+missing_in_book,STM-002185,trade never booked
+missing_in_book,STM-002219,trade never booked
+missing_in_book,STM-002231,trade never booked
+missing_in_book,STM-002244,trade never booked
+missing_in_book,STM-002287,trade never booked
+missing_in_statement,TRD-100019,trade not reported
+missing_in_statement,TRD-100023,trade not reported
+missing_in_statement,TRD-100031,trade not reported
+missing_in_statement,TRD-100063,trade not reported
+missing_in_statement,TRD-100165,trade not reported
+missing_in_statement,TRD-100256,trade not reported
+missing_in_statement,TRD-100278,trade not reported
+missing_in_statement,TRD-100341,trade not reported
+missing_in_statement,TRD-100409,trade not reported
+missing_in_statement,TRD-100517,trade not reported
+missing_in_statement,TRD-100555,trade not reported
+missing_in_statement,TRD-100561,trade not reported
+missing_in_statement,TRD-100571,trade not reported
+missing_in_statement,TRD-100629,trade not reported
+missing_in_statement,TRD-100666,trade not reported
+missing_in_statement,TRD-100682,trade not reported
+missing_in_statement,TRD-100833,trade not reported
+missing_in_statement,TRD-100857,trade not reported
+missing_in_statement,TRD-100932,trade not reported
+missing_in_statement,TRD-101063,trade not reported
+missing_in_statement,TRD-101123,trade not reported
+missing_in_statement,TRD-101178,trade not reported
+missing_in_statement,TRD-101234,trade not reported
+missing_in_statement,TRD-101289,trade not reported
+missing_in_statement,TRD-101432,trade not reported
+missing_in_statement,TRD-101436,trade not reported
+missing_in_statement,TRD-101709,trade not reported
+missing_in_statement,TRD-101736,trade not reported
+missing_in_statement,TRD-101875,trade not reported
+price,TRD-100052,price moved by -6.9 bp
+price,TRD-100212,price moved by -34.8 bp
+price,TRD-100221,price moved by 69.1 bp
+price,TRD-100274,price moved by -257.1 bp
+price,TRD-100303,price moved by -59.7 bp
+price,TRD-100553,price moved by -441.5 bp
+price,TRD-100829,price moved by 21.4 bp
+price,TRD-100977,price moved by -280.6 bp
+price,TRD-100991,price moved by -38.2 bp
+price,TRD-101003,price moved by 498.3 bp
+price,TRD-101073,price moved by 325.0 bp
+price,TRD-101137,price moved by -2.2 bp
+price,TRD-101145,price moved by -138.6 bp
+price,TRD-101147,price moved by -17.5 bp
+price,TRD-101261,price moved by 423.8 bp
+price,TRD-101307,price moved by -36.5 bp
+price,TRD-101363,price moved by 8.2 bp
+price,TRD-101495,price moved by 8.4 bp
+price,TRD-101598,price moved by 18.4 bp
+price,TRD-101628,price moved by -13.2 bp
+price,TRD-101663,price moved by -17.0 bp
+price,TRD-101687,price moved by 434.3 bp
+price,TRD-101689,price moved by 51.4 bp
+price,TRD-101744,price moved by -21.4 bp
+price,TRD-101781,price moved by -8.4 bp
+price,TRD-101824,price moved by -34.1 bp
+price,TRD-101838,price moved by -482.2 bp
+price,TRD-101933,price moved by 3.1 bp
+price,TRD-101942,price moved by 3.2 bp
+price,TRD-101964,price moved by -1.9 bp
+quantity,TRD-100032,quantity 4883 reported as 5856
+quantity,TRD-100097,quantity 200 reported as 187
+quantity,TRD-100112,quantity 200 reported as 232
+quantity,TRD-100430,quantity 5000 reported as 4463
+quantity,TRD-100533,quantity 1000 reported as 1172
+quantity,TRD-100534,quantity 3897 reported as 4014
+quantity,TRD-100574,quantity 5000 reported as 5703
+quantity,TRD-100688,quantity 3304 reported as 3034
+quantity,TRD-100735,quantity 5000 reported as 4199
+quantity,TRD-100831,quantity 2486 reported as 4286
+quantity,TRD-100849,quantity 638 reported as 667
+quantity,TRD-100902,quantity 200 reported as 203
+quantity,TRD-100954,quantity 2629 reported as 2692
+quantity,TRD-101012,quantity 1471 reported as 4171
+quantity,TRD-101025,quantity 200 reported as 175
+quantity,TRD-101045,quantity 3241 reported as 3325
+quantity,TRD-101161,quantity 250 reported as 280
+quantity,TRD-101214,quantity 962 reported as 926
+quantity,TRD-101228,quantity 1316 reported as 1175
+quantity,TRD-101247,quantity 2000 reported as 2233
+quantity,TRD-101319,quantity 500 reported as 523
+quantity,TRD-101324,quantity 1014 reported as 1041
+quantity,TRD-101391,quantity 250 reported as 205
+quantity,TRD-101425,quantity 2162 reported as 2021
+quantity,TRD-101553,quantity 5000 reported as 4030
+quantity,TRD-101661,quantity 4173 reported as 3592
+quantity,TRD-101745,quantity 250 reported as 205
+quantity,TRD-101751,quantity 250 reported as 244
+quantity,TRD-101904,quantity 2617 reported as 2546
+quantity,TRD-101907,quantity 4377 reported as 3771
+settlement_date,TRD-100008,settlement moved by +3 business days
+settlement_date,TRD-100061,settlement moved by +3 business days
+settlement_date,TRD-100216,settlement moved by +1 business days
+settlement_date,TRD-100296,settlement moved by -1 business days
+settlement_date,TRD-100302,settlement moved by +3 business days
+settlement_date,TRD-100395,settlement moved by +3 business days
+settlement_date,TRD-100401,settlement moved by -1 business days
+settlement_date,TRD-100428,settlement moved by +3 business days
+settlement_date,TRD-100521,settlement moved by +2 business days
+settlement_date,TRD-100628,settlement moved by -1 business days
+settlement_date,TRD-100693,settlement moved by +1 business days
+settlement_date,TRD-100717,settlement moved by +2 business days
+settlement_date,TRD-100727,settlement moved by +1 business days
+settlement_date,TRD-100941,settlement moved by +3 business days
+settlement_date,TRD-100966,settlement moved by +2 business days
+settlement_date,TRD-100994,settlement moved by +1 business days
+settlement_date,TRD-101078,settlement moved by -1 business days
+settlement_date,TRD-101087,settlement moved by +1 business days
+settlement_date,TRD-101147,settlement moved by -1 business days
+settlement_date,TRD-101165,settlement moved by +1 business days
+settlement_date,TRD-101214,settlement moved by +3 business days
+settlement_date,TRD-101280,settlement moved by +3 business days
+settlement_date,TRD-101286,settlement moved by +2 business days
+settlement_date,TRD-101370,settlement moved by +1 business days
+settlement_date,TRD-101409,settlement moved by -1 business days
+settlement_date,TRD-101553,settlement moved by +1 business days
+settlement_date,TRD-101638,settlement moved by +2 business days
+settlement_date,TRD-101662,settlement moved by +3 business days
+settlement_date,TRD-101775,settlement moved by +2 business days
+settlement_date,TRD-101783,settlement moved by +1 business days
+settlement_date,TRD-101946,settlement moved by +2 business days
+settlement_date,TRD-101989,settlement moved by +3 business days
