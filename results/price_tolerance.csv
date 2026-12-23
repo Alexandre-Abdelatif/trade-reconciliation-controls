@@ -1,0 +1,10 @@
+tolerance_type,tolerance,name,correct,false_alarms,missed,precision,recall
+amount,0.0,price,378,5391,13,0.0655,0.9668
+amount,0.001,price,378,3648,13,0.0939,0.9668
+amount,0.005,price,372,5,19,0.9867,0.9514
+amount,0.01,price,360,5,31,0.9863,0.9207
+amount,0.05,price,296,4,95,0.9867,0.7570
+basis points,1.0,price,376,229,15,0.6215,0.9616
+basis points,2.0,price,336,63,55,0.8421,0.8593
+basis points,5.0,price,272,4,119,0.9855,0.6957
+basis points,10.0,price,240,2,151,0.9917,0.6138

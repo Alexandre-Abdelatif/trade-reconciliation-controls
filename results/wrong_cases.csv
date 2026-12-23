@@ -1,0 +1,16 @@
+break_type,item_ref,outcome,injected_error,trade_ref,statement_refs,book_value,statement_value
+currency,TRD-100561,false alarm,,TRD-100561,STM-000655,CHF,GBP
+currency,TRD-100562,missed,CHF reported as GBP,,,,
+duplicate_in_book,TRD-100562,false alarm,,TRD-100562,,1664 at 212.5447,
+duplicate_in_book,TRD-101108,missed,trade booked twice,,,,
+missing_in_book,STM-000410,false alarm,,,STM-000410,,1641 at 372.6606
+missing_in_book,STM-000445,false alarm,,,STM-000445,,3359 at 372.5522
+missing_in_book,STM-001233,false alarm,,,STM-001233,,67 at 125.4722
+missing_in_book,STM-001478,false alarm,,,STM-001478,,926 at 124.1491
+missing_in_statement,TRD-100381,false alarm,,TRD-100381,,5000 at 372.5878,
+missing_in_statement,TRD-100561,missed,trade not reported,,,,
+missing_in_statement,TRD-101108,false alarm,,TRD-101108,,3692 at 378.2923,
+missing_in_statement,TRD-101214,false alarm,,TRD-101214,,962 at 124.1491,
+quantity,TRD-101088,false alarm,,TRD-101088,"STM-001214, STM-001219",200,133
+quantity,TRD-101214,missed,quantity 962 reported as 926,,,,
+settlement_date,TRD-101214,missed,settlement moved by +3 business days,,,,

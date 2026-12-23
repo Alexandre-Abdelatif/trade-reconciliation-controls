@@ -1,0 +1,68 @@
+reference_coverage,family,name,correct,false_alarms,missed,precision,recall
+0.0,breaks,missing_in_statement,546,245,28,0.6903,0.9512
+0.0,breaks,missing_in_book,660,692,24,0.4882,0.9649
+0.0,breaks,duplicate_in_statement,396,18,22,0.9565,0.9474
+0.0,breaks,duplicate_in_book,290,31,10,0.9034,0.9667
+0.0,breaks,price,690,18,111,0.9746,0.8614
+0.0,breaks,quantity,545,34,82,0.9413,0.8692
+0.0,breaks,currency,247,2,31,0.9920,0.8885
+0.0,breaks,settlement_date,488,11,63,0.9780,0.8857
+0.0,breaks,identifier_wrong,595,0,0,1.0000,1.0000
+0.0,breaks,identifier_format,1186,0,0,1.0000,1.0000
+0.0,breaks,all breaks,5643,1051,371,0.8430,0.9383
+0.0,links,pairs with reference,0,0,0,nan,nan
+0.0,links,pairs without reference,43389,893,1557,0.9798,0.9654
+0.0,links,all pairs,43389,893,1557,0.9798,0.9654
+0.0,baselines,All fields identical,24102,1778,20844,0.9313,0.5362
+0.0,baselines,Rules of this project,43389,893,1557,0.9798,0.9654
+0.35,breaks,missing_in_statement,579,160,34,0.7835,0.9445
+0.35,breaks,missing_in_book,667,439,17,0.6031,0.9751
+0.35,breaks,duplicate_in_statement,397,12,18,0.9707,0.9566
+0.35,breaks,duplicate_in_book,292,32,8,0.9012,0.9733
+0.35,breaks,price,725,14,82,0.9811,0.8984
+0.35,breaks,quantity,522,25,49,0.9543,0.9142
+0.35,breaks,currency,276,4,20,0.9857,0.9324
+0.35,breaks,settlement_date,527,9,41,0.9832,0.9278
+0.35,breaks,identifier_wrong,556,0,0,1.0000,1.0000
+0.35,breaks,identifier_format,1213,0,0,1.0000,1.0000
+0.35,breaks,all breaks,5754,695,269,0.8922,0.9553
+0.35,links,pairs with reference,15661,0,0,1.0000,1.0000
+0.35,links,pairs without reference,28401,423,839,0.9853,0.9713
+0.35,links,all pairs,44062,423,839,0.9905,0.9813
+0.35,baselines,Reference only,15471,198,29430,0.9874,0.3446
+0.35,baselines,All fields identical,24308,1802,20593,0.9310,0.5414
+0.35,baselines,Rules of this project,44062,423,839,0.9905,0.9813
+0.7,breaks,missing_in_statement,582,71,37,0.8913,0.9402
+0.7,breaks,missing_in_book,674,215,10,0.7582,0.9854
+0.7,breaks,duplicate_in_statement,383,7,7,0.9821,0.9821
+0.7,breaks,duplicate_in_book,298,36,2,0.8922,0.9933
+0.7,breaks,price,752,11,32,0.9856,0.9592
+0.7,breaks,quantity,524,24,21,0.9562,0.9615
+0.7,breaks,currency,279,1,9,0.9964,0.9688
+0.7,breaks,settlement_date,532,0,22,1.0000,0.9603
+0.7,breaks,identifier_wrong,565,0,0,1.0000,1.0000
+0.7,breaks,identifier_format,1216,0,0,1.0000,1.0000
+0.7,breaks,all breaks,5805,365,140,0.9408,0.9765
+0.7,links,pairs with reference,31181,0,1,1.0000,1.0000
+0.7,links,pairs without reference,13400,88,292,0.9935,0.9787
+0.7,links,all pairs,44581,88,293,0.9980,0.9935
+0.7,baselines,All fields identical,24709,1851,20165,0.9303,0.5506
+0.7,baselines,Reference only,30759,377,14115,0.9879,0.6855
+0.7,baselines,Rules of this project,44581,88,293,0.9980,0.9935
+1.0,breaks,missing_in_statement,575,5,22,0.9914,0.9631
+1.0,breaks,missing_in_book,683,29,1,0.9593,0.9985
+1.0,breaks,duplicate_in_statement,367,0,7,1.0000,0.9813
+1.0,breaks,duplicate_in_book,296,22,4,0.9308,0.9867
+1.0,breaks,price,755,17,8,0.9780,0.9895
+1.0,breaks,quantity,568,20,0,0.9660,1.0000
+1.0,breaks,currency,290,0,0,1.0000,1.0000
+1.0,breaks,settlement_date,574,0,0,1.0000,1.0000
+1.0,breaks,identifier_wrong,564,0,2,1.0000,0.9965
+1.0,breaks,identifier_format,1200,0,0,1.0000,1.0000
+1.0,breaks,all breaks,5872,93,44,0.9844,0.9926
+1.0,links,pairs with reference,44589,0,2,1.0000,1.0000
+1.0,links,pairs without reference,282,2,21,0.9930,0.9307
+1.0,links,all pairs,44871,2,23,1.0000,0.9995
+1.0,baselines,All fields identical,24776,1816,20118,0.9317,0.5519
+1.0,baselines,Reference only,43970,510,924,0.9885,0.9794
+1.0,baselines,Rules of this project,44871,2,23,1.0000,0.9995

@@ -1,0 +1,18 @@
+name,correct,false_alarms,missed,precision,recall
+pairs with reference,1606,0,0,1.0000,1.0000
+pairs without reference,642,9,13,0.9862,0.9802
+all pairs,2248,9,13,0.9960,0.9943
+missing_in_statement,28,3,1,0.9032,0.9655
+missing_in_book,28,4,0,0.8750,1.0000
+duplicate_in_statement,21,0,0,1.0000,1.0000
+duplicate_in_book,12,1,1,0.9231,0.9231
+price,30,0,0,1.0000,1.0000
+quantity,29,1,1,0.9667,0.9667
+currency,11,1,1,0.9167,0.9167
+settlement_date,31,0,1,1.0000,0.9688
+identifier_wrong,29,0,0,1.0000,1.0000
+identifier_format,63,0,0,1.0000,1.0000
+all breaks,282,10,5,0.9658,0.9826
+All fields identical,1235,111,1026,0.9175,0.5462
+Reference only,1579,25,682,0.9844,0.6984
+Rules of this project,2248,9,13,0.9960,0.9943
