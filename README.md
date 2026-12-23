@@ -26,12 +26,12 @@ The rules were then tested on 20 other generated datasets that were not used to 
 
 | 20 test datasets | Precision | Recall |
 |---|---|---|
-| Pairs: trade linked to the right statement lines | 99.8% | 99.4% |
-| Breaks: right row and right type | 94.1% | 97.7% |
+| Pairs: trade linked to the right statement lines | 99.8% | 99.3% |
+| Breaks: right row and right type | 94.1% | 97.6% |
 | Breaks, without the easy "identifier format" type | 92.6% | 97.0% |
 
 Precision is the share of what is reported that is right. Recall is the share of what exists that
-is found. For comparison, a join on the trade reference finds 68.6% of the pairs, and a join on
+is found. For comparison, a join on the trade reference finds 68.5% of the pairs, and a join on
 all the fields finds 55.1%.
 
 ![Precision and recall by type of break](docs/detection.png)
@@ -53,8 +53,8 @@ I looked at the errors on the 10 datasets used to write the rules.
 
 - **False "missing in book" (the weakest result, 75.8% precision on the test datasets).** 71 cases
   out of 80 come from the same situation: a trade reported in several fills, with an error, and
-  with a fill that has no usable reference. The fills no longer add up to the trade, so they are
-  shown as unknown lines.
+  with a fill that has no usable reference. The fills no longer agree with the trade in
+  quantity, average price or date, so they are shown as unknown lines.
 - **Identical trades.** Two trades can have the same instrument, side, day, quantity and price.
   62 of the 68 wrong pairs are swaps between such twins. If neither twin has an error, the report
   does not change. But a twin that is not reported can be called "booked twice" instead of "missing".
@@ -134,4 +134,4 @@ Ce projet rapproche le registre interne des opérations et le relevé d'une cont
 Des règles SQL (DuckDB) relient les lignes : égalité, tolérance de prix, puis opérations découpées.
 Chaque écart est classé par type, montant, ancienneté et gravité, dans un rapport Excel automatique.
 Les données sont synthétiques et les erreurs injectées sont connues, ce qui permet de mesurer la détection.
-Sur 20 jeux de test, 97,7 % des écarts sont trouvés et 94,1 % des écarts signalés sont réels.
+Sur 20 jeux de test, 97,6 % des écarts sont trouvés et 94,1 % des écarts signalés sont réels.

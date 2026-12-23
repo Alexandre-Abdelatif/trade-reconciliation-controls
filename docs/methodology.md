@@ -93,8 +93,8 @@ Effect of the share of trades quoted with our reference, 20 test datasets
 | Trades quoted | Pairs: precision | Pairs: recall | Breaks: precision | Breaks: recall | False alarms per dataset |
 |---|---|---|---|---|---|
 | 0% | 98.0% | 96.5% | 84.3% | 93.8% | 53 |
-| 35% | 99.1% | 98.1% | 89.2% | 95.5% | 35 |
-| 70% | 99.8% | 99.4% | 94.1% | 97.7% | 18 |
+| 35% | 99.0% | 98.1% | 89.2% | 95.5% | 35 |
+| 70% | 99.8% | 99.3% | 94.1% | 97.6% | 18 |
 | 100% | 100.0% | 99.9% | 98.4% | 99.3% | 5 |
 
 ## Checks made on the result
