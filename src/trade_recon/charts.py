@@ -88,24 +88,14 @@ def draw_detection(rows: list[dict], coverage: float, seeds: int, path: Path) ->
         f"Pooled over {seeds} generated datasets that were not used to set the rules",
     )
     axes.hlines(positions, precision, recall, color=GREY, linewidth=2, zorder=1)
-    dots = {"s": 75, "edgecolor": "white", "linewidth": 1.5}
+    dots = {"edgecolor": "white", "linewidth": 1.2}
+    # The diamond is larger and behind, so both marks stay visible when the values are equal.
+    recall_label = "Recall: share of the real breaks that are found"
     axes.scatter(
-        precision,
-        positions,
-        color=BLUE,
-        zorder=3,
-        label="Precision: share of the reported breaks that are real",
-        **dots,
+        recall, positions, s=170, color=ORANGE, marker="D", zorder=2, label=recall_label, **dots
     )
-    axes.scatter(
-        recall,
-        positions,
-        color=ORANGE,
-        marker="D",
-        zorder=2,
-        label="Recall: share of the real breaks that are found",
-        **dots,
-    )
+    precision_label = "Precision: share of the reported breaks that are real"
+    axes.scatter(precision, positions, s=60, color=BLUE, zorder=3, label=precision_label, **dots)
     axes.set_yticks(positions, [label(kind) for kind in order])
     axes.set_xlim(max(0.0, 5 * (min(precision + recall) // 5)), 100.6)
     axes.xaxis.set_major_formatter("{x:.0f}%")

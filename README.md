@@ -81,7 +81,7 @@ pip install -r requirements.txt -e .
 python -m trade_recon all
 ```
 
-The last command takes about two minutes. It generates the data, reconciles it, writes the report
+The last command takes two to five minutes. It generates the data, reconciles it, writes the report
 in `output/` and reproduces every figure and chart above in `results/` and `docs/`.
 
 To reconcile two files of your own with the same columns:
