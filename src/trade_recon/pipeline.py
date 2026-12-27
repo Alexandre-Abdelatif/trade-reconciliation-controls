@@ -55,6 +55,11 @@ def check_file(path: Path, columns: tuple[str, ...]) -> None:
     """Stop with a clear message if a file is absent, empty, badly shaped or has repeated keys."""
     if not path.is_file():
         raise InputError(f"{path}: file not found")
+    try:
+        path.read_text(encoding="utf-8")
+    except UnicodeDecodeError as error:
+        number = error.object.count(b"\n", 0, error.start) + 1
+        raise InputError(f"{path}: line {number} is not in UTF-8, save the file again") from error
     with path.open(encoding="utf-8-sig", newline="") as handle:
         rows = csv.reader(handle)
         header = next(rows, [])

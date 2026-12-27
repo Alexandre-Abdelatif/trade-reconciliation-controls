@@ -48,6 +48,13 @@ def test_wrong_file_is_refused(tmp_path: Path, content: str, message: str):
         check_file(path, ("key", "value"))
 
 
+def test_file_in_another_encoding_is_refused(tmp_path: Path):
+    path = tmp_path / "file.csv"
+    path.write_bytes("key,value\n1,a\n2,société\n".encode("cp1252"))
+    with pytest.raises(InputError, match="line 3 is not in UTF-8"):
+        check_file(path, ("key", "value"))
+
+
 @pytest.mark.parametrize(
     ("change", "check"),
     [
