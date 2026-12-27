@@ -105,7 +105,10 @@ def load_config(path: Path) -> Config:
     """Load the TOML file and check every value."""
     if not path.is_file():
         raise ConfigError(f"configuration file not found: {path}")
-    raw: dict[str, Any] = tomllib.loads(path.read_text(encoding="utf-8"))
+    try:
+        raw: dict[str, Any] = tomllib.loads(path.read_text(encoding="utf-8"))
+    except (tomllib.TOMLDecodeError, UnicodeDecodeError) as error:
+        raise ConfigError(f"{path} is not a valid TOML file: {error}") from error
     try:
         return Config(
             data=DataConfig(**raw["data"]),

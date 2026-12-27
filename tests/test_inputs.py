@@ -20,6 +20,7 @@ CONFIG_TEXT = (Path(__file__).parents[1] / "config.toml").read_text(encoding="ut
         ("high_amount = 500000", "high_amount = 5", "medium_amount"),
         ("price_tolerance_abs", "price_tolerence_abs", "unknown or missing parameter"),
         ("2026-11-30", "2026-11-29", "weekday"),
+        ("[matching]", "[matching", "not a valid TOML file"),
     ],
 )
 def test_wrong_configuration_is_refused(tmp_path: Path, old: str, new: str, message: str):
