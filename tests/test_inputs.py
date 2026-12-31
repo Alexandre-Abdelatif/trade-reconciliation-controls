@@ -61,6 +61,9 @@ def test_file_in_another_encoding_is_refused(tmp_path: Path):
         ({"deal_date": "2026-11-27"}, "Q01"),  # wrong date format
         ({"nominal": "1 00"}, "Q02"),
         ({"deal_price": "-50"}, "Q02"),
+        ({"nominal": "100.7"}, "Q02"),  # must not be rounded to 101
+        ({"deal_price": "nan"}, "Q02"),
+        ({"deal_price": "inf"}, "Q02"),
         ({"direction": "B"}, "Q03"),
         ({"ccy": "JPY"}, "Q04"),
         ({"deal_date": "01/12/2026"}, "Q05"),  # after the report date

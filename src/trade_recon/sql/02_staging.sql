@@ -12,6 +12,16 @@ CREATE OR REPLACE MACRO clean_reference(ref) AS
          ELSE nullif(trim(ref), '')
     END;
 
+-- A plain cast would round "100.7" to 101 without a word: only whole numbers are converted.
+CREATE OR REPLACE MACRO whole_number(value) AS
+    CASE WHEN TRY_CAST(value AS DOUBLE) = trunc(TRY_CAST(value AS DOUBLE))
+         THEN TRY_CAST(value AS BIGINT)
+    END;
+
+-- "nan" and "inf" are valid DOUBLE values, but not prices.
+CREATE OR REPLACE MACRO finite_number(value) AS
+    CASE WHEN isfinite(TRY_CAST(value AS DOUBLE)) THEN TRY_CAST(value AS DOUBLE) END;
+
 -- Weekdays after start_day, up to and including end_day.
 CREATE OR REPLACE MACRO business_days(start_day, end_day) AS
     len(list_filter(generate_series(start_day + 1, end_day, INTERVAL 1 DAY),
@@ -28,8 +38,8 @@ SELECT
     TRY_CAST(settlement_date AS DATE)  AS settlement_date,
     clean_code(isin)                   AS isin,
     upper(trim(side))                  AS side,
-    TRY_CAST(quantity AS BIGINT)       AS quantity,
-    TRY_CAST(price AS DOUBLE)          AS price,
+    whole_number(quantity)             AS quantity,
+    finite_number(price)               AS price,
     upper(trim(currency))              AS currency
 FROM raw_book;
 
@@ -42,8 +52,8 @@ SELECT
     CAST(try_strptime(value_date, '%d/%m/%Y') AS DATE)  AS settlement_date,
     clean_code(security_id)                             AS isin,
     CASE upper(trim(direction)) WHEN 'SELL' THEN 'BUY' WHEN 'BUY' THEN 'SELL' END AS side,
-    TRY_CAST(nominal AS BIGINT)                         AS quantity,
-    TRY_CAST(deal_price AS DOUBLE)                      AS price,
+    whole_number(nominal)                               AS quantity,
+    finite_number(deal_price)                           AS price,
     upper(trim(ccy))                                    AS currency
 FROM raw_statement;
 
