@@ -2,9 +2,11 @@
 
 from pathlib import Path
 
+import duckdb
 import pytest
 from conftest import Runner, book_row, line
 
+from trade_recon import __main__ as command_line
 from trade_recon.__main__ import main
 from trade_recon.config import ConfigError, load_config
 from trade_recon.pipeline import ControlError, InputError, check_controls, check_file
@@ -92,3 +94,23 @@ def test_command_line_reports_a_missing_file(tmp_path: Path, monkeypatch, caplog
         arguments += [f"--{name}", str(tmp_path / f"{name}.csv")]
     assert main(arguments) == 1
     assert "file not found" in caplog.text
+
+
+@pytest.mark.parametrize(
+    ("error", "message"),
+    [
+        (PermissionError(13, "Permission denied", "report.xlsx"), "report.xlsx: access denied"),
+        (duckdb.IOException("file is already open"), "is another program using it"),
+    ],
+)
+def test_command_line_reports_a_file_in_use(monkeypatch, caplog, error: Exception, message: str):
+    def fail(*args, **kwargs):
+        raise error
+
+    monkeypatch.chdir(Path(__file__).parents[1])
+    monkeypatch.setattr(command_line, "run_reconcile", fail)
+    arguments = ["reconcile", "--report-date", "2026-11-30"]
+    for name in ("book", "statement", "instruments"):
+        arguments += [f"--{name}", f"{name}.csv"]
+    assert main(arguments) == 1
+    assert message in caplog.text

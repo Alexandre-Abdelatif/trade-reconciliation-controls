@@ -126,6 +126,12 @@ def main(arguments: list[str] | None = None) -> int:
     except (ConfigError, InputError, ControlError) as error:
         log.error("%s", error)
         return 1
+    except PermissionError as error:
+        log.error("%s: access denied, is it open in Excel?", error.filename)
+        return 1
+    except duckdb.IOException as error:
+        log.error("the database cannot be opened, is another program using it? %s", error)
+        return 1
     return 0
 
 
